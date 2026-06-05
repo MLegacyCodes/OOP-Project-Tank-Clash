@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sufya\\Desktop\\OOP Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4AB15505-BEC8-4051-B701-2038C54DB097}|Proj_1\\Proj_1.vcxproj|C:\\Users\\sufya\\Desktop\\OOP Project\\Proj_1\\Proj_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4AB15505-BEC8-4051-B701-2038C54DB097}|Proj_1\\Proj_1.vcxproj|solutionrelative:Proj_1\\Proj_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AB15505-BEC8-4051-B701-2038C54DB097}|Proj_1\\Proj_1.vcxproj|C:\\Users\\sufya\\Desktop\\OOP Project\\Proj_1\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4AB15505-BEC8-4051-B701-2038C54DB097}|Proj_1\\Proj_1.vcxproj|solutionrelative:Proj_1\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 201,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Proj_1.cpp",
+              "DocumentMoniker": "C:\\Users\\sufya\\Desktop\\OOP Project\\Proj_1\\Proj_1.cpp",
+              "RelativeDocumentMoniker": "Proj_1\\Proj_1.cpp",
+              "ToolTip": "C:\\Users\\sufya\\Desktop\\OOP Project\\Proj_1\\Proj_1.cpp",
+              "RelativeToolTip": "Proj_1\\Proj_1.cpp",
+              "ViewState": "AgIAABMDAAAAAAAAAAAAAKkCAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-29T17:34:56.345Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\sufya\\Desktop\\OOP Project\\Proj_1\\packages.config",
+              "RelativeDocumentMoniker": "Proj_1\\packages.config",
+              "ToolTip": "C:\\Users\\sufya\\Desktop\\OOP Project\\Proj_1\\packages.config",
+              "RelativeToolTip": "Proj_1\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-04-29T17:39:56.617Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
